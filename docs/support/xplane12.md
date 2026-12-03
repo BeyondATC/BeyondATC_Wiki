@@ -175,7 +175,7 @@ BeyondATC will show **Connecting to X-Plane 12...** and then **Connected to X-Pl
 | Feature | On X-Plane 12 |
 |---|---|
 | In-sim toolbar | Not available. Use the BeyondATC app. |
-| In-sim taxi arrows | In-sim taxi arrows are currently not available. |
+| In-sim taxi arrows | Supported. As there is no in-sim toolbar, show or hide them from the BeyondATC app or with your taxi arrows keybind. |
 | Flight plan import | SimBrief, and for VFR flights a flight plan file (`.fms`, `.pln` or `.lnmpln`). The MSFS world map import is MSFS only. |
 | Weather | X-Plane supports live weather only. The MSFS 2024 **Enable Historic Weather** option has no effect. |
 | Aircraft with custom datarefs | Some aircraft use their own radio systems and may not follow frequency changes from BeyondATC. If you find BeyondATC cannot read or send frequencies from your X-Plane aircraft, please submit a bug report. |
