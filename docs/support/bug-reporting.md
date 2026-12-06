@@ -19,6 +19,9 @@ Not everything is a bug - sometimes you just need help understanding an error, a
 - 🛠️ Mods, experienced users, and community members regularly assist with troubleshooting.  
 - ❌ It’s fine if you don’t know whether it’s a bug - just describe the issue.
 
+!!! warning "Attach your log file to your first post"
+    When you start a discussion in `#batc-support`, **include your log file in that first message** - don't wait to be asked for it. The log is the first thing anyone helping you will need, and posting it up front saves a round trip and gets you an answer much faster. See [How to get your log files](#how-to-get-your-log-files) for where to find it.
+
 > 💬 **While we can't guarantee an immediate answer, you're never bothering anyone by asking. This is the place to learn and get help. If you did not receive any response after a few hours, you are free to ask again.**
 
 ---
