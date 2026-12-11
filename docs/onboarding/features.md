@@ -8,6 +8,7 @@
 BeyondATC provides the following:
 
 - Worldwide IFR with realistic procedures and phraseology for FAA and ICAO
+- Full VFR flight rules, with procedures and phraseology for the US, UK and Australia *(see [VFR](../vfr/index.md))*
 - A world-class voice recognition system, designed for simmers all over the world
 - A fully local voice model with worldwide accents
 - A premium cloud voice model that you can choose to use with premium characters  
@@ -26,10 +27,6 @@ BeyondATC provides the following:
 - Independent COM1 and COM2 radio support (COM2 is monitor only) 
 - Supports MSFS 2020 and MSFS 2024
 - Supports X-Plane 12 *(see [X-Plane 12](../support/xplane12.md))*
-
-On our experimental branch, we are currently working on:
-
-- Full VFR flight rules, focusing on procedures from the US, UK and AUS
 
 List of features that are NOT available but are planned:
 

@@ -1,7 +1,7 @@
 ---
 title: "VFR | United States"
-description: "A complete VFR flight in the United States with BeyondATC: Class B/C departure clearances, closed traffic, landing clearances, flight following and airspace transitions."
-og_description: "A complete VFR flight in the United States with BeyondATC: Class B/C departure clearances, closed traffic, landing clearances, flight following and airspace transitions."
+description: "A complete VFR flight in the United States with BeyondATC: Class B/C departure clearances, closed traffic, landing clearances, flight following, airspace transitions and Special VFR."
+og_description: "A complete VFR flight in the United States with BeyondATC: Class B/C departure clearances, closed traffic, landing clearances, flight following, airspace transitions and Special VFR."
 ---
 
 # 🇺🇸 VFR in the United States
@@ -25,7 +25,7 @@ At a **Class B or C** field, a pre-taxi departure clearance is required first, s
 
 ## Class B/C Departure Clearance
 
-Departing a Class B or C airport requires a call to **Clearance Delivery** before taxi. Use **Request VFR Departure**, or add flight following with **VFR Departure + Flight Following**:
+Departing a Class B or C airport requires a departure clearance before taxi. Call **Clearance Delivery** and use **Request VFR Departure**, or add flight following with **VFR Departure + Flight Following**:
 
 **Class C departure:**
 
@@ -57,19 +57,19 @@ Contact Ground and state your **intentions**: pattern work or a VFR departure. B
 
 | Speaker                    | Response                                                     |
 | -------------------------- | ------------------------------------------------------------ |
-| :material-airplane: N123AB | Burbank Ground, N123AB, Cessna 172, request taxi for closed traffic. |
+| :material-airplane: N123AB | Burbank Ground, N123AB, Cessna 172, with information Foxtrot, request taxi for closed traffic. |
 
 **Example (departure):**
 
 | Speaker                    | Response                                                    |
 | -------------------------- | ----------------------------------------------------------- |
-| :material-airplane: N123AB | Burbank Ground, N123AB, Cessna 172, request taxi for VFR departure. |
+| :material-airplane: N123AB | Burbank Ground, N123AB, Cessna 172, with information Foxtrot, request taxi for VFR departure. |
 
 **Example (departure with flight following):**
 
 | Speaker                    | Response                                                                                        |
 | -------------------------- | ----------------------------------------------------------------------------------------------- |
-| :material-airplane: N123AB | Burbank Ground, N123AB, Cessna 172, request taxi for VFR departure to the north, with flight following. |
+| :material-airplane: N123AB | Burbank Ground, N123AB, Cessna 172, with information Foxtrot, request taxi for VFR departure to the north, with flight following. |
 
 ATC will respond with runway and taxi routing. If you asked for flight following, Ground first gives you the departure frequency and squawk, then the taxi instructions after your readback:
 
@@ -303,13 +303,14 @@ If you report clear by voice without saying where you're headed, ATC will ask yo
 
 ## Arriving from Outside the Airport
 
-If you are flying inbound, call up Tower with the **Report Inbound**. This will expands into **Inbound: Landing** or **Inbound: Pattern Work**. You will then provide your information using the **Position Report** button (type, distance, direction, altitude, intention and ATIS letter) and ATC answers with the pattern entry. By voice you can say the whole thing in one call:
+If you are flying inbound, call up Tower with **Report Inbound**. This expands into **Inbound: Landing** or **Inbound: Pattern Work**, your copilot will send your aircraft type, position, altitude, intention and ATIS letter to ATC and ATC will advise you of your pattern entry:
 
 | Speaker                          | Response                                                                                                     |
 | -------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| :material-airplane: N123AB       | Palo Alto Tower, N123AB, Cessna 172, inbound for landing, with information Alpha.                            |
-| :material-airplane: N123AB       | Palo Alto Tower, N123AB, Cessna 172, five miles to the west at 2,500 feet, inbound for landing, with information Alpha, N123AB. |
+| :material-airplane: N123AB       | Palo Alto Tower, N123AB, Cessna 172, 5 miles to the west at 2,500 feet, inbound for landing, with information Alpha. |
 | :simple-tower: Palo Alto Tower   | N3AB, Palo Alto Tower, enter left downwind runway 27, report midfield downwind.                               |
+
+Make the call about 15 miles out. If you call a Class D tower from too far away you will be asked to call back when you are closer.
 
 Depending on where you are, ATC may instead give you a base entry or a straight-in:
 
@@ -320,7 +321,7 @@ Depending on where you are, ATC may instead give you a base entry or a straight-
 
 If you would rather have one of the others, the **Request straight-in** / **Request base entry** buttons are offered with the clearance.
 
-**Class B/C fields:** the inbound call belongs to **Approach**, not Tower. Call the approach frequency, get a squawk and (at Bravo) *"cleared into the Class Bravo airspace"*, and you'll be sequenced and handed to Tower at about 7 miles. If you call too early Tower they will redirect you back to approach.
+**Class B/C fields:** the inbound call belongs to **Approach**, not Tower. Call the approach frequency, get a squawk and (at Bravo) *"cleared into the Los Angeles Bravo airspace"*, and you'll be sequenced and handed to Tower at about 7 miles. If you call too early Tower they will redirect you back to approach.
 
 ---
 
@@ -361,27 +362,73 @@ Respond with **Traffic In Sight** (*"traffic in sight"*) or **Looking for Aircra
 !!! tip "Flight following must be requested"
     Flight following is only provided when you request it using one of the methods above.
 
+!!! info "Airspace ahead"
+    When ATC ends your radar service close to a Class Bravo, Charlie or Delta ahead of you, ATC will advise you of who to call: *"…you are 4 miles east of the Dallas Fort Worth Bravo airspace, Regional Approach 125.2."*
+
 ---
 
 ## Airspace Transitions
 
-You may need to cross controlled airspace on your VFR flight. Request the transition from the controller that owns the airspace.
+You may need to cross controlled airspace on your VFR flight. Request the transition from the controller that owns the airspace: **Tower** for a Class Delta, **Approach** for a Class Bravo or Charlie. The button label follows the airspace: **Request Bravo Transition**, **Request Charlie Transition**, or **Request Delta Transition**.
+
+**Class Delta:**
 
 | Speaker                        | Response                                                                                                                      |
 | ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| :material-airplane: N738FE     | Nantucket Tower, N738FE, Cessna 208, 8 miles east of Nantucket Memorial at 3,000, request transition through the Class Delta. |
-| :simple-tower: Nantucket Tower | N738FE, proceed through the Class Delta as requested, maintain VFR.                                                           |
+| :material-airplane: N738FE     | Nantucket Tower, N738FE, Cessna 208, 8 miles east of Nantucket Memorial at 2,000, request transition through the Class Delta. |
+| :simple-tower: Nantucket Tower | N738FE, transition approved, altimeter 30.02, report clear of the Class Delta.                                                |
+| :material-airplane: N738FE     | Transition approved, will report clear, N738FE.                                                                               |
 
-The button label follows the airspace: **Request Bravo Transition**, **Request Charlie Transition**, or **Request Delta Transition**. What ATC says on entry and when you leave the airspace depends on the class:
+Once you are out of the airspace you can use **Report Clear of the Delta**. However reporting clear of Class D airspace is not required.
 
-| Airspace | Entry clearance | Release on exit |
+**Class Bravo or Charlie:** Approach will give you a squawk code first, before they can identify you on radar:
+
+| Speaker                       | Response                                                                                                   |
+| ----------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| :material-airplane: N123AB    | SoCal Approach, N123AB, Cessna 172, 12 miles west of Burbank at 3,500, request transition through the Class Charlie. |
+| :simple-tower: SoCal Approach | N123AB, squawk 4521.                                                                                       |
+| :material-airplane: N123AB    | Squawk 4521, N123AB.                                                                                       |
+| :simple-tower: SoCal Approach | N123AB, radar contact, 12 miles west of Burbank, altimeter 30.02, proceed on course, maintain VFR.         |
+| :material-airplane: N123AB    | Proceeding on course, maintain VFR, N123AB.                                                                |
+
+What you need before you enter, and what ATC says when you leave, depends on the class:
+
+| Airspace | You need | On entry | On exit |
+|---|---|---|---|
+| **Bravo** | A clearance | *"…cleared through the Los Angeles Bravo airspace, maintain VFR at or below 3,500."* | *"N123AB, leaving Los Angeles Bravo airspace, radar service terminated, squawk VFR, frequency change approved."* |
+| **Charlie** | Two-way radio contact | *"…proceed on course, maintain VFR."* | *"N123AB, radar service terminated, squawk VFR, frequency change approved."*, about 20 miles from the airport |
+| **Delta** | Two-way radio contact | *"…transition approved, altimeter 30.02, report clear of the Class Delta."* | *"N738FE, clear of the Class Delta, frequency change approved."* |
+
+If you have flight following, your flight following will continue after the airspace.
+
+!!! info "Class Charlie needs no clearance"
+    You will not hear *"cleared"* or *"approved"* in a Class Charlie. The rule is two-way radio contact: once the controller answers **with your callsign** (*"N123AB, squawk 4521"* or *"N123AB, standby"*), you may enter. A Class Bravo is different: stay outside until you hear *"cleared through the … Bravo airspace"*.
+
+!!! info "Standby and remain outside"
+    A busy controller may answer *"N123AB, standby"* and call you back. If you hear *"remain outside the Class Charlie airspace"* (or Bravo, or Delta), or *"aircraft calling SoCal Approach, standby"* without your callsign, stay out until the controller calls you. Use **Cancel Transit Request** if you no longer want the transition.
+
+!!! info "Flying above or below airspace"
+    Remember, if you are flying above or below the airspace you do not need a transition. If you ask a Class D tower while above its airspace, they will let you know no clearance is required.
+
+---
+
+## Special VFR
+
+When the weather at a field is below VFR minimums (a ceiling under 1,000 feet or visibility under 3 miles), you can ask for **Special VFR** to depart, arrive or cross its surface area. Each Special VFR button sits alongside the normal VFR request, BeyondATC will list SVFR flows first when reported weather is below VFR minimums but due to weather limitations, we do not block off options based on weather.
+
+| You want to | Use | ATC clears you |
 |---|---|---|
-| **Bravo** | *"N738FE, radar contact, 8 miles east of Nantucket Memorial, cleared through the Boston Bravo airspace, maintain VFR at or below 3,500."* | *"N738FE, leaving the Boston Bravo airspace, radar service terminated, squawk VFR, frequency change approved."* |
-| **Charlie** | *"N738FE, transition through the Nantucket Charlie approved, maintain VFR."* | *"N738FE, clear of the Nantucket Charlie, radar service terminated, squawk VFR, frequency change approved."* |
-| **Delta** | *"N738FE, proceed through the Class Delta as requested, maintain VFR."* | *"N738FE, clear of the Class Delta, frequency change approved."* |
+| **Depart** (Class B/C) | **Request Special VFR Departure** on Clearance Delivery | *"N123AB, cleared out of the Burbank surface area, maintain special VFR conditions, at or below 3,000, departure frequency 124.6, squawk 4521."* |
+| **Depart** (Class D) | **Taxi: Special VFR Departure** on Ground | Tower gives the clearance when you report ready: *"N123AB, cleared out of the Palo Alto surface area, maintain special VFR conditions, departure frequency 135.65, squawk 4521, runway 31, cleared for takeoff."* Tower hands you to Departure after takeoff. |
+| **Arrive** | **Request Special VFR Entry**, next to **Report Inbound** | *"N123AB, cleared to enter the Palo Alto surface area, maintain special VFR conditions."*, then the pattern entry |
+| **Cross** | **Request Special VFR Transition** | *"N123AB, cleared through the Palo Alto surface area, maintain special VFR conditions."* |
 
-!!! info "Flying below airspace"
-    Remember, if you are flying below airspace you do not need a clearance.
+Each request will run like a standard VFR request with SVFR phraseology as needed. In your readback, ensure you state you will be flying Special VFR.
+
+IFR traffic has priority. If an IFR aircraft is in or near the surface area, ATC delays your clearance: *"N123AB, expect 3 minutes delay, maintain VFR outside the Palo Alto surface area"*, or *"hold short runway 31, expect 2 minutes delay"* on the ground. ATC calls you with the clearance when the traffic is clear.
+
+!!! info "Airports without Special VFR"
+    Fixed-wing Special VFR is not permitted at 33 major US airports (as part of 14 CFR Part 91, Appendix D), such as Los Angeles, Atlanta and Chicago O'Hare.
 
 ---
 

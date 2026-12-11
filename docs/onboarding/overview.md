@@ -8,11 +8,6 @@ Take your flight simulation experience to the next level with BeyondATC, an add-
 
 BeyondATC offers a significant upgrade to your flight simulation experience, combining advanced AI with real-world ATC procedures to deliver a high level of immersion. Whether you’re an experienced pilot or just starting, BeyondATC enhances your Microsoft Flight Simulator with realistic and engaging ATC interactions, making every flight more authentic.
 
-!!! info "Early Access"
-    BeyondATC has always and will always be a program made by simmers for simmers. Because of this, we want your help in building this program and we launched BeyondATC in Early Access! We feel it's important to include the community in our development to help guide the direction of the program and ensure the most requested features are included.
-    
-    This means if you purchase BeyondATC, you are getting a program still under development. This program will include bugs and strange behavior. Please make sure you understand this before making your purchase decision.
-
 ## Technical information
 
 | Title                     | Detail                                                                                                           |

@@ -1,7 +1,7 @@
 ---
 
-og_description: Official guide about bug reporting and support for BeyondATC. An overview of how support and bug reporting work, including best practices, expectations, and how to contribute effectively during early access.
-description: Official guide about bug reporting and support for BeyondATC. An overview of how support and bug reporting work, including best practices, expectations, and how to contribute effectively during early access.
+og_description: Official guide about bug reporting and support for BeyondATC. An overview of how support and bug reporting work, including best practices, expectations, and how to contribute effectively.
+description: Official guide about bug reporting and support for BeyondATC. An overview of how support and bug reporting work, including best practices, expectations, and how to contribute effectively.
 
 ---
 

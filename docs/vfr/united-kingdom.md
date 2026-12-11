@@ -1,7 +1,7 @@
 ---
 title: "VFR | United Kingdom"
-description: "A complete VFR flight in the United Kingdom with BeyondATC: startup and QNH, circuits, the overhead join, control zone entry via VRPs, Basic and Traffic Services, and zone transits."
-og_description: "A complete VFR flight in the United Kingdom with BeyondATC: startup and QNH, circuits, the overhead join, control zone entry via VRPs, Basic and Traffic Services, and zone transits."
+description: "A complete VFR flight in the United Kingdom with BeyondATC: startup and QNH, circuits, the overhead join, control zone entry via VRPs, Basic and Traffic Services, zone transits, and Special VFR."
+og_description: "A complete VFR flight in the United Kingdom with BeyondATC: startup and QNH, circuits, the overhead join, control zone entry via VRPs, Basic and Traffic Services, zone transits, and Special VFR."
 ---
 
 # 🇬🇧 VFR in the United Kingdom
@@ -402,6 +402,8 @@ Once you are squawking correctly, Approach will identify you and clear you in to
 | :simple-tower: Bristol Radar | G-ABCD, identified 5 miles northeast of Bristol, cleared to enter the Bristol control zone, routing via Cheddar, runway 27 threshold and Chew Valley, VFR, not above altitude 2,000 feet, Bristol QNH 1013, report entering the zone at Cheddar. |
 | :material-airplane: G-ABCD   | Cleared to enter the Bristol control zone, routing via Cheddar, runway 27 threshold and Chew Valley, VFR, not above altitude 2,000 feet, QNH 1013, wilco, G-ABCD.                               |
 
+Your readback must include the altitude and the QNH.
+
 The *"report entering the zone at …"* instruction is not always given; an identified aircraft is watched on radar, so ATC sometimes ends the clearance at the QNH. The report buttons are available either way.
 
 ### Standby, refusals and cancelling
@@ -487,6 +489,25 @@ If you leave without reporting, ATC will let you know:
 | :simple-tower: Bristol Radar | G-ABCD, approaching the edge of controlled airspace, leaving controlled airspace, Basic Service. |
 
 From here you will be under a basic service until you cancel it or leave Approaches area of responsibility. You can use **Report Changing Frequencies** to request a frequency change. See [Basic & Traffic Services](#basic-traffic-services).
+
+---
+
+## Special VFR
+
+When the weather in a control zone is below VFR minima (a cloud ceiling under 1,500 feet or visibility under 5 km), you can ask for **Special VFR** to leave, enter or cross the zone. Each Special VFR button sits alongside the normal VFR request, BeyondATC will list SVFR flows first when reported weather is below VFR minima but due to weather limitations, we do not block off options based on weather.
+
+| You want to | Use | ATC clears you |
+|---|---|---|
+| **Depart** | **Taxi: Special VFR Departure** in the taxi sub-menu | With your departure clearance at the holding point: *"G-ABCD, hold position. Runway 27, after departure you are cleared to the zone boundary, route to the north, Special VFR not above altitude 2,000 feet, QNH 1013, squawk 4571."* |
+| **Arrive** | **Request Special VFR Entry**, next to **Request Join** | *"G-ABCD, cleared to enter the Bristol control zone, Special VFR not above altitude 2,000 feet."*, then the join instructions |
+| **Cross** | **Request Special VFR Transit**, next to **Request Zone Transit** | *"…cleared to enter the Bristol control zone, routing via Cheddar, runway 27 threshold and Chew Valley, Special VFR not above altitude 2,000 feet, Bristol QNH 1013."* |
+
+Each request will run like a standard VFR request with SVFR phraseology as needed. In your readback, ensure you state you will be flying Special VFR.
+
+IFR traffic has priority. If an IFR aircraft is in or near the zone, ATC delays your clearance: *"G-ABCD, remain outside controlled airspace, expect clearance at 45. Time is 38."*, or *"hold position, expect clearance shortly"* at the runway. ATC calls you with the clearance when the traffic is clear.
+
+!!! info "Note"
+    Special VFR is offered at fields that have their own control zone.
 
 ---
 

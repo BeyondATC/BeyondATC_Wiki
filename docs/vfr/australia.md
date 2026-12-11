@@ -1,7 +1,7 @@
 ---
 title: "VFR | Australia"
-description: "A complete VFR flight in Australia with BeyondATC: start approval and QNH, Class C airways clearances, circuits with base-turn clearances, Surveillance Information Service, and AWIS."
-og_description: "A complete VFR flight in Australia with BeyondATC: start approval and QNH, Class C airways clearances, circuits with base-turn clearances, Surveillance Information Service, and AWIS."
+description: "A complete VFR flight in Australia with BeyondATC: start approval and QNH, Class C airways clearances, circuits with base-turn clearances, Surveillance Information Service, Special VFR, and AWIS."
+og_description: "A complete VFR flight in Australia with BeyondATC: start approval and QNH, Class C airways clearances, circuits with base-turn clearances, Surveillance Information Service, Special VFR, and AWIS."
 ---
 
 # 🇦🇺 VFR in Australia
@@ -361,6 +361,8 @@ Once you are squawking, Approach will identify you and clears you into controlle
 | :simple-tower: Gold Coast Approach  | VH-ABC, identified 10 miles south of Gold Coast, cleared to enter the Gold Coast control zone, via the runway 14 threshold, VFR, not above altitude 1,500 feet, QNH 1019, report clear of the zone. |
 | :material-airplane: VH-ABC       | Cleared to enter the Gold Coast control zone, via the runway 14 threshold, VFR, not above altitude 1,500 feet, QNH 1019, wilco, VH-ABC.                       |
 
+Your readback must include the altitude and the QNH.
+
 !!! info "Note"
     The *"report …"* instruction is not always given; an identified aircraft is watched on radar, so ATC sometimes ends the clearance at the QNH. The report buttons are available either way.
 
@@ -427,6 +429,23 @@ Report clear with **Report Clear of Zone**, or by voice. The radar control servi
 | :simple-tower: Gold Coast Approach  | VH-ABC, roger, leaving controlled airspace, Flight Following.  |
 
 From here the normal service rules apply: keep it, cancel with *"terminate surveillance service"*, or change frequency.
+
+---
+
+## Special VFR
+
+When the weather in a control zone is below VFR minima (visibility under 5,000 metres), you can ask for **Special VFR** to leave, enter or cross the zone. Each Special VFR button sits alongside the normal VFR request, BeyondATC will list SVFR flows first when reported weather is below VFR minima but due to weather limitations, we do not block off options based on weather.
+
+| You want to | Use | ATC clears you |
+|---|---|---|
+| **Depart** (Class C) | **Request Special VFR Clearance**, next to **Request Airways Clearance** | *"VH-ABC, cleared to leave the Gold Coast control zone, not above 1,500 feet, Special VFR, departure frequency 125.6, squawk 3651."* |
+| **Depart** (Class D) | **Taxi: Special VFR Departure** in the taxi sub-menu | Tower gives the clearance when you report ready: *"VH-ABC, hold position. Runway 29, after departure you are cleared to leave the Bankstown control zone, not above 2,000 feet, Special VFR, QNH 1019, squawk 3000."* |
+| **Arrive** | **Request Special VFR Entry**, next to **Request Join** | Class C: *"…cleared to Gold Coast, Special VFR, not above 1,500 feet, expect runway 14, QNH 1019. Report field in sight."* Class D: *"VH-ABC, cleared to enter the Bankstown control zone, Special VFR, not above 2,000 feet."*, then the join instructions |
+| **Cross** | **Request Special VFR Transit**, next to **Request Zone Transit** | *"…cleared to enter the Gold Coast control zone, via the runway 14 threshold, Special VFR, not above 1,500 feet, QNH 1019."* |
+
+Each request will run like a standard VFR request with SVFR phraseology as needed. In your readback, ensure you state you will be flying Special VFR.
+
+IFR traffic has priority. If an IFR aircraft is in or near the zone, ATC delays your clearance: *"VH-ABC, remain outside controlled airspace, expect Special VFR clearance in 3 minutes"*, or *"hold short runway 29, expect Special VFR clearance in 2 minutes"* on the ground. ATC calls you with the clearance when the traffic is clear.
 
 ---
 

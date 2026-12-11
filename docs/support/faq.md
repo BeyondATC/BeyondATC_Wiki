@@ -10,11 +10,6 @@ description: Find all frequently asked questions about BeyondATC and their answe
 
 ## General questions
 
-???+ info "What does Early Access mean?"
-    Early Access is way for you to purchase and use the program before it is complete. This approach enables users to participate in the final development stages by providing feedback, reporting bugs, and suggesting improvements. In return, users get a chance to explore new features ahead of the final release.
-
-    **This means if you purchase BeyondATC, you are getting a program still under development. This program will include bugs and strange behavior. Please make sure you understand this before making your purchase decision.**
-
 ??? info "How much does BeyondATC cost?"
     The basic pack is priced at $29.99. This pack includes all core features, with no additional purchases required unless you choose to buy Premium Characters for enhanced voice options. Additionally, a Supporter Pack is available for $59.99 if you want to support our development, granting access to the experimental branch where new features are introduced first for testing as a thank you.
 
@@ -24,7 +19,7 @@ description: Find all frequently asked questions about BeyondATC and their answe
     Yes! BeyondATC comes with a large amount of Premium Characters included in the base purchase (about an hour of speaking time), and that is yours to use from the moment you purchase the product. However, you are not required to use this voice model at all. The product works entirely from start to finish with the Basic Voice Model, and requires no additional purchases of any kind. Additionally, it will include all future updates and upcoming features!
 
 ??? info "What is the Supporter's Pack?"
-    The Supporter's Pack is a pack that you can buy to support the development of BeyondATC. We give access to the experimental branch as a 'thank you' to our users so you get something fun in return for your donation. What the experimental branch is NOT is a paywall for features. All features that start in experimental will end up in the public branch. So we want to encourage all users to think of the Supporter's Pack in this way - please do not purchase the Supporter's Pack to get a single feature. Do so only if you want to support our development. 
+    The Supporter's Pack is a pack that you can buy to support the development of BeyondATC. We give access to the experimental branch as a 'thank you' to our users so you get something fun in return for your donation. What the experimental branch is NOT is a paywall for features. All features that start in experimental will end up in the stable branch. So we want to encourage all users to think of the Supporter's Pack in this way - please do not purchase the Supporter's Pack to get a single feature. Do so only if you want to support our development. 
 
 ??? info "Is BeyondATC powered by AI?"
     We use the latest in AI technologies to process your voice, decide what the ATC should do, and generate highly realistic responses with AI voices. We are implementing a LLM to make communication more natural with ATC.

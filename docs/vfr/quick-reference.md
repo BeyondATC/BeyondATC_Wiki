@@ -17,8 +17,9 @@ Each of these also exists as a button. Saying the full phrase skips the button s
 | Class B/C departure clearance (US) | *"{Clearance}, {callsign}, {type}, with information {ATIS}, VFR to {destination}"* |
 | Airspace transition (US) | *"Request transition through the Class {Bravo/Charlie/Delta}"* |
 | Zone transit (UK/AU) | *"Request zone transit"* → details on "pass your message" |
+| Special VFR | Add *"Special VFR"* to the request: *"Request Special VFR departure"*, *"Inbound, request Special VFR to land"* (US), *"Request Special VFR entry"* (UK), *"Request Special VFR zone transit"* (UK) |
 | Airways clearance (AU Class C) | *"Request airways clearance"* |
-| Join the circuit | *"Report inbound"* (US) / *"Request join"* (UK/AU) |
+| Join the circuit | *"{type}, {position}, {altitude}, inbound for landing"* (US) / *"Request join"* (UK/AU) |
 | Circuit report | *"Downwind runway 27, touch and go"* (US) / *"Downwind"* (UK/AU) |
 | Traffic response | *"Traffic in sight"* or *"visual"* / *"Looking for traffic"* (radar services also accept *"negative contact"*) |
 | Go around | *"Going around"* |

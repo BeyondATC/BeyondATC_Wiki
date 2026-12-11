@@ -9,13 +9,13 @@ og_description: "Self-announcing on CTAF/UNICOM at fields with no ATC, and the i
 ## Uncontrolled Fields: CTAF & UNICOM
 
 !!! warning "CTAF & UNICOM Traffic"
-    Stage Two does not have AI VFR traffic, this will come with Stage Three - as such CTAF and UNICOM frequencies will have no other traffic communicating on them
+    AI VFR traffic is currently contained to circuit aircraft and does not yet use CTAF and UNICOM frequencies - as such these frequencies will have no other traffic communicating on them
 
 Unlike controlled airspace, at fields with no ATC, you will usually broadcast your intentions **in the blind**. Tune the CTAF/UNICOM and the interface switches to announce buttons covering the whole visit:
 
 | Phase | Announcements |
 |---|---|
-| Ground | Taxi (departure / circuits / parking), backtrack, lining up |
+| Ground | Taxi (departure / circuits or pattern work / parking), backtrack, lining up |
 | Departure | Departing north/east/south/west, or remaining in the pattern |
 | Inbound | Inbound, overflying |
 | Circuit | Crosswind (🇬🇧🇦🇺), downwind, base, final (downwind, base and final with your intention) |
@@ -32,6 +32,9 @@ An example broadcast:
 !!! info "Note"
     Regional wording is applied depending on where you fly.
 
+!!! info "Untowered fields inside Class B or C airspace (🇺🇸)"
+    A few US fields without a tower sit inside a Class B or C surface area. When you announce your taxi or departure there, you'll see an **Airspace** info box which will tell you who to call after departure.
+
 ---
 
 ## Broadcast Frequencies
@@ -47,7 +50,7 @@ Most untowered fields carry their own CTAF or UNICOM frequency from the airport'
 | 121.500 | GUARD (Monitor only) | Worldwide |
 
 !!! info "Note"
-    These frequencies are broadcast only - meaning no one will reply to your broadcasts. We plan to have VFR Traffic make their own announcements on these frequencies when Stage Three is released.
+    These frequencies are broadcast only - meaning no one will reply to your broadcasts. We plan to have VFR Traffic make their own announcements on these frequencies in a future update.
 
 ---
 

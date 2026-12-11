@@ -19,7 +19,7 @@ This **one-time** purchase will give you **the same** **lifetime access** as the
 It includes:
 
 - Everything included in the BeyondATC Basic Pack
-- Access to the development branch: you will have early access to the newest features **that will be released in the basic pack later**
+- Access to the experimental branch: you get the newest features first, **before they are released to the stable build**
 - Special Discord role and access to a special chat lounge
 - A donut minigame
 
