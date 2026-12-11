@@ -65,6 +65,7 @@ plugins:
         'beginner-guide/arrival.md': 'ifr/arrival.md'
         'knowledge-base/vfr.md': 'vfr/index.md'
         'knowledge-base/vfr-stage-two.md': 'vfr/index.md'
+        'support/xplane12.md': 'knowledge-base/xplane12.md'
   - meta-descriptions:
       export_csv: false
       quiet: false
@@ -102,6 +103,9 @@ nav:
   - Knowledge Base:
     - 'knowledge-base/index.md'
     - 'Toolbar': 'knowledge-base/toolbar.md'
+    - 'Setting up your callsign': 'knowledge-base/callsign.md'
+    - 'Emergencies': 'knowledge-base/emergencies.md'
+    - 'X-Plane 12': 'knowledge-base/xplane12.md'
     - CPDLC:
       - 'CPDLC' : 'knowledge-base/cpdlc.md'
       - 'Fenix A320 Family' : 'knowledge-base/cpdlc-a320fenix.md'
@@ -111,7 +115,6 @@ nav:
   - Support:
     - 'Bug reporting': 'support/bug-reporting.md'
     - 'FAQ': 'support/faq.md'
-    - 'X-Plane 12': 'support/xplane12.md'
     - 'Common issues':
       - "Stuck in the login screen": 'support/common-issues/stucklogin.md'
       - "Fatal error": 'support/common-issues/fatal.md'

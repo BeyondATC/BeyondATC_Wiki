@@ -399,10 +399,27 @@ hide:
                 </div>
             </a>
 
-            <a href="../support/xplane12" class="card" data-title="X-Plane 12">
+            <a href="xplane12" class="card" data-title="X-Plane 12">
                 <div class="card-icon">🛩️</div>
                 <h3>X-Plane 12</h3>
                 <p>Install the BeyondATC plugin and traffic models, and fix common problems with X-Plane 12</p>
+                <div class="card-footer">
+                    <div class="difficulty">
+                        <span>Intermediate</span>
+                        <div class="difficulty-dots">
+                            <span class="dot active"></span>
+                            <span class="dot active"></span>
+                            <span class="dot"></span>
+                        </div>
+                    </div>
+                    <span class="arrow">→</span>
+                </div>
+            </a>
+
+            <a href="emergencies" class="card" data-title="Emergencies">
+                <div class="card-icon">🚨</div>
+                <h3>Emergencies</h3>
+                <p>Declare a Mayday or Pan Pan, divert, and learn how ATC handles emergencies and radio failures</p>
                 <div class="card-footer">
                     <div class="difficulty">
                         <span>Intermediate</span>

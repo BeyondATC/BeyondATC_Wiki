@@ -12,6 +12,6 @@ BeyondATC offers a significant upgrade to your flight simulation experience, com
 
 | Title                     | Detail                                                                                                           |
 | ------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Compatibility             | :material-check: Microsoft Flight Simulator 2020 <br> :material-check: Microsoft Flight Simulator 2024 <br> :material-check: X-Plane 12 ([setup guide](../support/xplane12.md)) |
+| Compatibility             | :material-check: Microsoft Flight Simulator 2020 <br> :material-check: Microsoft Flight Simulator 2024 <br> :material-check: X-Plane 12 ([setup guide](../knowledge-base/xplane12.md)) |
 | Platform                  | :material-check: Steam (MSFS 2020 / MSFS 2024 / X-Plane 12) <br> :material-check: Microsoft Store (MSFS 2020 / MSFS 2024) <br> :material-check: PC (X-Plane 12) <br> :material-close: Xbox |
 | Requirements              | :material-check: Microsoft Flight Simulator or X-Plane 12<br>:material-check: Internet Connection<br>:material-check: Simbrief |

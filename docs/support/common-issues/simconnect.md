@@ -3,7 +3,7 @@
 If you're having trouble connecting to BeyondATC or if BeyondATC is unable to connect to your simulator, please follow these steps to diagnose and resolve the issue.  
 
 !!! info "X-Plane 12"
-    On X-Plane 12, BeyondATC connects through the BeyondATC plugin. If BeyondATC cannot connect to X-Plane, see the [X-Plane 12 troubleshooting](../xplane12.md#troubleshooting) first.
+    On X-Plane 12, BeyondATC connects through the BeyondATC plugin. If BeyondATC cannot connect to X-Plane, see the [X-Plane 12 troubleshooting](../../knowledge-base/xplane12.md#troubleshooting) first.
 
 ---
 

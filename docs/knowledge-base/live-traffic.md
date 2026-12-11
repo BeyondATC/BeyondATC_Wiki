@@ -39,7 +39,7 @@ To use Live Traffic you need three things in place:
         BravoAirspace ATG uses the simulator's built-in (native) traffic models, so it's available on **MSFS 2024** only. 
 
     !!! info "X-Plane 12"
-        On X-Plane 12, BeyondATC uses Bluebell CSL, X-CSL or Traffic Global models instead. See [Traffic models on X-Plane 12](../support/xplane12.md#traffic-models).
+        On X-Plane 12, BeyondATC uses Bluebell CSL, X-CSL or Traffic Global models instead. See [Traffic models on X-Plane 12](xplane12.md#traffic-models).
 
 ---
 

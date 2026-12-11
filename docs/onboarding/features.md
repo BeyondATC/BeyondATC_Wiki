@@ -17,6 +17,8 @@ BeyondATC provides the following:
 - The ability to interact with ATC via Voice, Buttons or AI Co-Pilot
 - Dynamic Runway/SID/STAR selection based on our own extensive collection of airport ops
 - PIREPS, Direct-Tos, Altitude Changes and more
+- Emergencies: Mayday, Pan Pan, minimum fuel, diversions and radio failure *(see [Emergencies](../knowledge-base/emergencies.md))*
+- Holding patterns: Allows you to request holds, ATC will also give you holds at published missed approaches and procedural holds (please note, holds on STAR's will only be given when you are too high and will be expanded in future updates)
 - ILS Approaches, Visual Approaches based on weather, vectoring and more
 - An in-sim toolbar to control BeyondATC (especially useful for VR and sim pits) *(MSFS only)*
 - Custom Traffic injection and control based on up to worldwide traffic schedules
@@ -26,11 +28,10 @@ BeyondATC provides the following:
 - GSX Integration *(MSFS only)*
 - Independent COM1 and COM2 radio support (COM2 is monitor only) 
 - Supports MSFS 2020 and MSFS 2024
-- Supports X-Plane 12 *(see [X-Plane 12](../support/xplane12.md))*
+- Supports X-Plane 12 *(see [X-Plane 12](../knowledge-base/xplane12.md))*
 
 List of features that are NOT available but are planned:
 
-- Emergency Procedures
 - Oceanic Procedures
-- Holds
 - IFR/VFR Transition
+- Helicopters

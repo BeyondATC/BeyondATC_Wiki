@@ -24,7 +24,7 @@ The BeyondATC Toolbar is an in-sim panel for Microsoft Flight Simulator 2020 and
     The toolbar is a companion to the app, not a replacement. BeyondATC must be running on the same PC. All settings remain available in the app.
 
 !!! info "X-Plane 12"
-    The toolbar is available for MSFS only. On X-Plane 12, use the BeyondATC app. See [X-Plane 12](../support/xplane12.md).
+    The toolbar is available for MSFS only. On X-Plane 12, use the BeyondATC app. See [X-Plane 12](xplane12.md).
 
 ## Download and installation
 

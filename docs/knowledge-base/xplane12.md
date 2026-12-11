@@ -259,7 +259,7 @@ When you uninstall BeyondATC, it also removes the BeyondATC plugin from your X-P
 
 X-Plane 12 support is still new, so your reports help us a lot. When you report a problem, include:
 
-- Your BeyondATC log files (see [How to get your log files](bug-reporting.md#how-to-get-your-log-files)).
+- Your BeyondATC log files (see [How to get your log files](../support/bug-reporting.md#how-to-get-your-log-files)).
 - X-Plane's `Log.txt`, in your X-Plane 12 folder.
 
-Please report problems in our [Discord](https://discord.gg/beyondatc), following the [bug reporting guide](bug-reporting.md).
+Please report problems in our [Discord](https://discord.gg/beyondatc), following the [bug reporting guide](../support/bug-reporting.md).

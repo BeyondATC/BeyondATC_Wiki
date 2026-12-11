@@ -30,7 +30,7 @@ description: Find all frequently asked questions about BeyondATC and their answe
 ??? info "Which simulators is BeyondATC be available for?"
     BeyondATC is designed for Microsoft Flight Simulator 2020 and 2024 on PC.
 
-    X-Plane 12 is also supported. See [X-Plane 12](xplane12.md) for the setup and the current limitations.
+    X-Plane 12 is also supported. See [X-Plane 12](../knowledge-base/xplane12.md) for the setup and the current limitations.
 
     It is technically not possible to support Xbox.
 
@@ -48,13 +48,12 @@ description: Find all frequently asked questions about BeyondATC and their answe
     You can load a new flight plan by using the escape key in BeyondATC. It will bring you to the main menu where you can load your new flight.
 
 ??? info "Are diversions supported?"
-    Diversions are not supported at the moment and might be added later as part of the emergencies procedures. However, there is a workaround that you can use to make a diversion in the meantime:
+    Yes. You can divert to your filed alternates, ETOPS fields or when under an emergency to your 3 nearest fields. See [Emergencies](../knowledge-base/emergencies.md).
 
-    - Enter in a holding pattern if necessary
-    - File a new Simbrief flight plan to your diversion airport
-    - Hit the escape key in BeyondATC to go back to the main menu
-    - Load your new flight plan and choose the correct flight phase
-    - You will be told to be off course and given a new direct to. Go direct to this fix and continue your flight to the alternate airport.
+??? info "Are holds supported?"
+    Yes. You can use **Request Hold** and pick any fix on your remaining route; you can also ask by voice or CPDLC. Published holds are marked **(published)**. When you are ready to exit your hold use **Request Hold Exit**.
+
+    You can also ask for a hold on a go-around while you are flying the published missed approach. ATC may give you a hold too, for example if you are too high on an arrival that has a published hold ahead.
 
 ??? info "Can I request a different approach?"
     Yes. From ATC's arrival call until you are cleared for the approach, use the **Request Approach Change** button to pick from the approaches available for your runway, or ask by voice. The request only shows when there is another approach available to pick.
@@ -128,20 +127,20 @@ description: Find all frequently asked questions about BeyondATC and their answe
 ??? info "Which models will BeyondATC use for AI Traffic?"
     BeyondATC will use whatever models you have installed in your simulator, including any combination of AIG, FSLTL, and FS Traffic. On MSFS 2024 you can also use BravoAirspace Airline Traffic Global (ATG).
 
-    On X-Plane 12, BeyondATC uses Bluebell CSL, X-CSL and Traffic Global models. See [Traffic models on X-Plane 12](xplane12.md#traffic-models).
+    On X-Plane 12, BeyondATC uses Bluebell CSL, X-CSL and Traffic Global models. See [Traffic models on X-Plane 12](../knowledge-base/xplane12.md#traffic-models).
 
     !!! note "Traffic Global (Just Flight) on X-Plane 12"
-        For the Just Flight Traffic Global models, disable the Traffic Global plugin itself so that it does not inject its own traffic. The recommended way is to rename `X-Plane 12\Resources\plugins\Traffic Global\win_x64\Traffic Global.xpl` to `Traffic Global.bak`, which you can rename back at any time. Disabling it in **Plugins > Plugin Admin** also works, but has to be done again every time you restart X-Plane. See [Traffic Global](xplane12.md#traffic-global).
+        For the Just Flight Traffic Global models, disable the Traffic Global plugin itself so that it does not inject its own traffic. The recommended way is to rename `X-Plane 12\Resources\plugins\Traffic Global\win_x64\Traffic Global.xpl` to `Traffic Global.bak`, which you can rename back at any time. Disabling it in **Plugins > Plugin Admin** also works, but has to be done again every time you restart X-Plane. See [Traffic Global](../knowledge-base/xplane12.md#traffic-global).
 
 ??? info "Can I use xPilot, LiveTraffic or other traffic plugins on X-Plane 12 with BeyondATC installed?"
     Yes. The BeyondATC plugin only takes X-Plane's TCAS while a BeyondATC flight with traffic is running, and gives it back when you return to the BeyondATC menu, turn traffic off, or close BeyondATC. Use the other plugin when you are not flying with BeyondATC, not at the same time.
 
-    If another plugin has TCAS when your BeyondATC flight starts, or takes it during the flight, BeyondATC turns its traffic off and tells you which plugin has it. Stop or disconnect that plugin, then turn traffic back on in **Options**. See [Using other traffic plugins](xplane12.md#using-other-traffic-plugins).
+    If another plugin has TCAS when your BeyondATC flight starts, or takes it during the flight, BeyondATC turns its traffic off and tells you which plugin has it. Stop or disconnect that plugin, then turn traffic back on in **Options**. See [Using other traffic plugins](../knowledge-base/xplane12.md#using-other-traffic-plugins).
 
 ??? info "BeyondATC says that no traffic liveries are found"
     Make sure you have installed models for at least one provider (AIG, FSLTL or FS Traffic) in the community folder of the MSFS version you are using - or, on MSFS 2024, BravoAirspace ATG. If it still doesn't work, start BeyondATC as an administrator.
 
-    On X-Plane 12, see [Traffic models on X-Plane 12](xplane12.md#traffic-models).
+    On X-Plane 12, see [Traffic models on X-Plane 12](../knowledge-base/xplane12.md#traffic-models).
 
 ??? info "Can BeyondATC use the new traffic models that come with MSFS 2024?"
     Yes, in two ways on MSFS 2024:

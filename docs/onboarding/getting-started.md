@@ -7,7 +7,7 @@ Download the latest version of the installer here: [https://www.beyondatc.net/do
 Launch the installer as an administrator and install the software.
 
 !!! info "X-Plane 12"
-    If you fly X-Plane 12, the installer will also prompt you to install the BeyondATC plugin. See [X-Plane 12](../support/xplane12.md) for the full setup.
+    If you fly X-Plane 12, the installer will also prompt you to install the BeyondATC plugin. See [X-Plane 12](../knowledge-base/xplane12.md) for the full setup.
 
 ---
 
@@ -103,7 +103,7 @@ Settings in details:
     We currently recommend using **FSLTL models**, as they offer the best integration with the system. On MSFS 2024 you can also use **BravoAirspace ATG**, which adds airline liveries to the simulator's built-in (native) traffic models.
 
     !!! info "X-Plane 12"
-        On X-Plane 12, BeyondATC uses different models: **Bluebell CSL**, **X-CSL** or **Traffic Global**. See [Traffic models on X-Plane 12](../support/xplane12.md#traffic-models).
+        On X-Plane 12, BeyondATC uses different models: **Bluebell CSL**, **X-CSL** or **Traffic Global**. See [Traffic models on X-Plane 12](../knowledge-base/xplane12.md#traffic-models).
 
 2. **Install models (if needed)**  
    If you don’t have any aircraft models installed, you can download the FBW installer and install the Base Models from **FSLTL traffic**:  [Download FBW Installer](https://api.flybywiresim.com/installer)
@@ -210,7 +210,7 @@ Go to Options &gt; Assistance Options
     1. **Plugins > Plugin Admin**  
         - Disable the **Traffic Global** plugin, and do not run other traffic plugins (**LiveTraffic**, **xPilot**, **X-IvAp/Altitude**, **swift**) during a BeyondATC flight.  
 
-    See [X-Plane 12](../support/xplane12.md#setting-up-x-plane-12) for the full setup.
+    See [X-Plane 12](../knowledge-base/xplane12.md#setting-up-x-plane-12) for the full setup.
 
 !!! info
     On MSFS, BeyondATC only supports **Live Weather** due to MSFS limitations. For accurate weather reports from ATIS, Live Weather must be enabled. On X-Plane 12, use **real weather**. In both simulators, you can choose the time of day to reflect the desired traffic for that time.
