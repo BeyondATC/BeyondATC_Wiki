@@ -71,7 +71,7 @@ ATC evaluates the runway state and will issue one of the following:
 
 | Instruction | Meaning |
 |---|---|
-| **Hold short** | Traffic on or approaching the runway |
+| **Hold at C1** | Traffic on or approaching the runway |
 | **Line up and wait** | Enter the runway but hold for takeoff clearance |
 | **Cleared for takeoff** | All clear, takeoff clearance issued |
 
@@ -83,7 +83,7 @@ When it is safe to do so, ATC will issue takeoff clearance.
 
 | Speaker                     | Response                                                                   |
 | --------------------------- | -------------------------------------------------------------------------- |
-| :simple-tower: Oxford Tower | G-ABCD, Oxford Tower, wind 270 degrees 10 knots, runway 27, cleared for takeoff. |
+| :simple-tower: Oxford Tower | G-ABCD, runway 27, cleared for takeoff, surface wind 270 degrees, 10 knots. |
 
 If you are departing the area (not doing circuits), ensure you have requested a VFR departure. What happens next depends on airspace around the field.
 
@@ -123,14 +123,14 @@ If you decline a service, you are released instead:
 
 | Speaker                      | Response                                                                        |
 | ---------------------------- | ------------------------------------------------------------------------------- |
-| :simple-tower: Bristol Radar | G-ABCD, leaving controlled airspace, squawk conspicuity, QNH 1013, frequency change approved. |
+| :simple-tower: Bristol Radar | G-ABCD, leaving controlled airspace, squawk conspicuity, Cotswold 1013, frequency change approved. |
 
 
 Approach keeps providing the service until you reach the edge of its radar coverage, then tells you:
 
 | Speaker                      | Response                                                                                          |
 | ---------------------------- | ------------------------------------------------------------------------------------------------- |
-| :simple-tower: Bristol Radar | G-ABCD, leaving my radar coverage, Traffic Service terminated, squawk conspicuity, suggest you freecall Cardiff Radar on 119.155. |
+| :simple-tower: Bristol Radar | G-ABCD, leaving my radar coverage, radar service terminated, squawk conspicuity, suggest you freecall Cardiff Radar on 119.155. |
 
 If no other unit is in range, the release ends with *"frequency change approved"* instead of a suggested station. From here you can call a LARS unit or London Information for a service of your own; see [Basic & Traffic Services](#basic-traffic-services).
 
@@ -144,7 +144,7 @@ If you're on a local flight and want to come back before you've left the area, y
 | Speaker                         | Response                                                               |
 | ------------------------------- | ---------------------------------------------------------------------- |
 | :material-airplane: G-ABCD      | Ronaldsway Tower, G-ABCD, request rejoin.                              |
-| :simple-tower: Ronaldsway Tower | G-ABCD, join right hand downwind, runway 26, not above altitude 1,000 feet VFR, QNH 1019, report downwind. |
+| :simple-tower: Ronaldsway Tower | G-ABCD, join right hand downwind, runway 26, height 1,000 feet, QFE 1017, report downwind. |
 
 If you've already been handed to Approach, they'll send you back to Tower for the rejoin.
 
@@ -218,7 +218,7 @@ At a field without controlled airspace there is no departure clearance to obtain
 
 | Speaker                     | Response                                                          |
 | --------------------------- | ----------------------------------------------------------------- |
-| :material-airplane: G-ABCD  | G-ABCD, leaving the ATZ to the north, request frequency change.   |
+| :material-airplane: G-ABCD  | G-ABCD, leaving the ATZ to the north, leaving the frequency.      |
 | :simple-tower: Oxford Tower | G-ABCD, freecall Brize Radar 124.280.                             |
 
 
@@ -234,7 +234,7 @@ Report final as you turn onto the final leg. ATC issues clearance on final.
 | Speaker                     | Response                                                       |
 | --------------------------- | -------------------------------------------------------------- |
 | :material-airplane: G-ABCD  | Oxford Tower, G-ABCD, final runway 27.                         |
-| :simple-tower: Oxford Tower | G-ABCD, surface wind 270 degrees, 10 knots, runway 27, cleared to land. |
+| :simple-tower: Oxford Tower | G-ABCD, runway 27, cleared to land, surface wind 270 degrees, 10 knots. |
 
 !!! info "Note"
     **If the runway is occupied** when you report final, ATC defers your clearance until the runway is clear. You can request a go-around at any time during this phase.
@@ -285,10 +285,10 @@ If you are flying inbound and want to join the circuit, call Tower with **Reques
 
 | Speaker                     | Response                                                                                                              |
 | --------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| :material-airplane: G-ABCD  | Oxford Tower, G-ABCD, request join.                                                                                   |
+| :material-airplane: G-ABCD  | Oxford Tower, G-ABCD, information B, request join.                                                                    |
 | :simple-tower: Oxford Tower | G-ABCD, Oxford Tower, squawk 7010, QNH 1013, runway 27 in use, pass your message.                                    |
-| :material-airplane: G-ABCD  | PA-28 from Kemble to Oxford, 8 miles to the north of Oxford, altitude 2,000 feet on QNH 1013, VFR, inbound for landing, G-ABCD. |
-| :simple-tower: Oxford Tower | G-ABCD, join left hand downwind, runway 27, not above altitude 1,000 feet VFR, QNH 1013, report downwind.            |
+| :material-airplane: G-ABCD  | G-ABCD, PA-28, from Kemble to Oxford, 8 miles to the north of Oxford, altitude 2,000 feet QNH 1013, VFR, inbound for landing. |
+| :simple-tower: Oxford Tower | G-ABCD, join downwind, runway 27, height 1,000 feet, QFE 1003, report downwind.                                      |
 
 Three join types are available. ATC will issue one based on traffic and conditions:
 
@@ -304,10 +304,10 @@ At fields with a separate **Approach** frequency, make the join request to Appro
 
 | Speaker                      | Response                                                                                                                          |
 | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| :material-airplane: G-ABCD   | Bristol Radar, G-ABCD, request join.                                                                                              |
-| :simple-tower: Bristol Radar | G-ABCD, Bristol Radar, squawk 7010, QNH 1013, runway 27 in use, pass your message.                                                |
-| :material-airplane: G-ABCD   | PA-28 from Kemble to Bristol, 12 miles to the north of Bristol, altitude 2,000 feet on QNH 1013, VFR, inbound for landing, request join via Cheddar, G-ABCD. |
-| :simple-tower: Bristol Radar | G-ABCD, cleared to enter the Bristol control zone VFR, route via Cheddar, join left hand downwind, runway 27, not above altitude 1,000 feet VFR, QNH 1013, report downwind. |
+| :material-airplane: G-ABCD   | Bristol Radar, G-ABCD, information B, request join.                                                                               |
+| :simple-tower: Bristol Radar | G-ABCD, Bristol Radar, squawk 7010, runway 27 in use, pass your message.                                                          |
+| :material-airplane: G-ABCD   | G-ABCD, PA-28, from Kemble to Bristol, 12 miles to the north of Bristol, altitude 2,000 feet QNH 1013, VFR, request join via Cheddar, inbound for landing. |
+| :simple-tower: Bristol Radar | G-ABCD, cleared to enter the Bristol control zone VFR, route via Cheddar, join downwind, runway 27, not above altitude 1,000 feet, QNH 1013. |
 
 Report the entry point with **Report Overhead Cheddar**. Inside the zone you are under a radar control service; Approach transfers you to Tower once you report the aerodrome in sight:
 
@@ -331,11 +331,11 @@ The overhead join is a UK-specific procedure where you cross the airfield 1,000 
 
 | Speaker                     | Response                                                                  |
 | --------------------------- | ------------------------------------------------------------------------- |
-| :simple-tower: Oxford Tower | G-ABCD, join overhead runway 27, altitude 2,200 feet VFR, QNH 1005, report overhead. |
+| :simple-tower: Oxford Tower | G-ABCD, join overhead runway 27, height 2,000 feet, QFE 1003, report overhead. |
 | :material-airplane: G-ABCD  | G-ABCD, overhead.                                                         |
 | :simple-tower: Oxford Tower | G-ABCD, report descending deadside.                                       |
 | :material-airplane: G-ABCD  | G-ABCD, descending deadside.                                              |
-| :simple-tower: Oxford Tower | G-ABCD, join left hand downwind, runway 27, report downwind.              |
+| :simple-tower: Oxford Tower | G-ABCD, join downwind, runway 27, report downwind.                        |
 
 You are now in the standard circuit; proceed as normal from [Circuit Reporting](#circuit-reporting).
 
@@ -399,8 +399,8 @@ Once you are squawking correctly, Approach will identify you and clear you in to
 
 | Speaker                      | Response                                                                                                                                                                                        |
 | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| :simple-tower: Bristol Radar | G-ABCD, identified 5 miles northeast of Bristol, cleared to enter the Bristol control zone, routing via Cheddar, runway 27 threshold and Chew Valley, VFR, not above altitude 2,000 feet, Bristol QNH 1013, report entering the zone at Cheddar. |
-| :material-airplane: G-ABCD   | Cleared to enter the Bristol control zone, routing via Cheddar, runway 27 threshold and Chew Valley, VFR, not above altitude 2,000 feet, QNH 1013, wilco, G-ABCD.                               |
+| :simple-tower: Bristol Radar | G-ABCD, identified 5 miles northeast of Bristol, cleared to cross the Bristol control zone, routing via Cheddar, runway 27 threshold and Chew Valley, VFR, not above altitude 2,000 feet, Bristol QNH 1013, report entering the zone at Cheddar. |
+| :material-airplane: G-ABCD   | Cleared to cross the Bristol control zone, routing via Cheddar, runway 27 threshold and Chew Valley, VFR, not above altitude 2,000 feet, QNH 1013, wilco, G-ABCD.                               |
 
 Your readback must include the altitude and the QNH.
 
@@ -500,7 +500,7 @@ When the weather in a control zone is below VFR minima (a cloud ceiling under 1,
 |---|---|---|
 | **Depart** | **Taxi: Special VFR Departure** in the taxi sub-menu | With your departure clearance at the holding point: *"G-ABCD, hold position. Runway 27, after departure you are cleared to the zone boundary, route to the north, Special VFR not above altitude 2,000 feet, QNH 1013, squawk 4571."* |
 | **Arrive** | **Request Special VFR Entry**, next to **Request Join** | *"G-ABCD, cleared to enter the Bristol control zone, Special VFR not above altitude 2,000 feet."*, then the join instructions |
-| **Cross** | **Request Special VFR Transit**, next to **Request Zone Transit** | *"…cleared to enter the Bristol control zone, routing via Cheddar, runway 27 threshold and Chew Valley, Special VFR not above altitude 2,000 feet, Bristol QNH 1013."* |
+| **Cross** | **Request Special VFR Transit**, next to **Request Zone Transit** | *"…cleared to cross the Bristol control zone, routing via Cheddar, runway 27 threshold and Chew Valley, Special VFR not above altitude 2,000 feet, Bristol QNH 1013."* |
 
 Each request will run like a standard VFR request with SVFR phraseology as needed. In your readback, ensure you state you will be flying Special VFR.
 

@@ -19,7 +19,7 @@ Unlike controlled airspace, at fields with no ATC, you will usually broadcast yo
 | Departure | Departing north/east/south/west, or remaining in the pattern |
 | Inbound | Inbound, overflying |
 | Circuit | Crosswind (🇬🇧🇦🇺), downwind, base, final (downwind, base and final with your intention) |
-| UK joins | Joining overhead, descending dead side |
+| UK joins | Joining overhead, dead side descending |
 | Going around | Going around (while airborne) |
 | After landing | Clear of runway |
 

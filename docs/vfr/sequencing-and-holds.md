@@ -20,7 +20,7 @@ Used for lighter IFR conflicts when you are on the downwind leg.
 | Region | Instruction |
 |---|---|
 | 🇺🇸 US | *"Extend your downwind, I'll call your base."* |
-| 🇬🇧 UK | *"Continue downwind."* or *"Extend downwind, I'll call your base."* |
+| 🇬🇧 UK | *"Continue downwind."* or *"Extend downwind number two."* |
 | 🇦🇺 AU | *"Extend downwind, I'll call your base."* |
 
 ATC will call you back when it's safe to turn base:
@@ -58,7 +58,7 @@ If the runway becomes unavailable while you are on final, ATC will issue a go-ar
 | Region | Instruction |
 |---|---|
 | 🇺🇸 US | *"Go around, make left traffic."* |
-| 🇬🇧 UK | *"Go around, I say again, go around. Make left hand circuit."* |
+| 🇬🇧 UK | *"Go around, I say again, go around, acknowledge."* |
 | 🇦🇺 AU | *"Go around, make left circuit."* |
 
 !!! note "Note"
@@ -67,7 +67,7 @@ If the runway becomes unavailable while you are on final, ATC will issue a go-ar
     | Region | Response |
     |---|---|
     | 🇺🇸 US | *"Roger, make left traffic, runway 27, report midfield downwind."* |
-    | 🇬🇧 UK | *"Roger, go around acknowledged. Make left hand circuits, runway 27, report downwind."* |
+    | 🇬🇧 UK | *"Roger."* |
     | 🇦🇺 AU | *"Roger, go around. Make left circuit, runway 29, report turning base."* |
 
 ---
