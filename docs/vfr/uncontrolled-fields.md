@@ -9,7 +9,7 @@ og_description: "Self-announcing on CTAF/UNICOM at fields with no ATC, and the i
 ## Uncontrolled Fields: CTAF & UNICOM
 
 !!! warning "CTAF & UNICOM Traffic"
-    AI VFR traffic is currently contained to circuit aircraft and does not yet use CTAF and UNICOM frequencies - as such these frequencies will have no other traffic communicating on them
+    AI VFR traffic is currently contained to circuit aircraft - as such only circuit traffic will make calls on these frequencies
 
 Unlike controlled airspace, at fields with no ATC, you will usually broadcast your intentions **in the blind**. Tune the CTAF/UNICOM and the interface switches to announce buttons covering the whole visit:
 
@@ -50,7 +50,7 @@ Most untowered fields carry their own CTAF or UNICOM frequency from the airport'
 | 121.500 | GUARD (Monitor only) | Worldwide |
 
 !!! info "Note"
-    These frequencies are broadcast only - meaning no one will reply to your broadcasts. We plan to have VFR Traffic make their own announcements on these frequencies in a future update.
+    These frequencies are broadcast only - meaning no one will reply to your broadcasts.
 
 ---
 

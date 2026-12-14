@@ -44,7 +44,7 @@ We also have topic pages that apply no matter where you are flying: [Setting Up 
 - **Airspace awareness**: US Class Bravo/Charlie/Delta classified from real airspace data, departure clearances at B/C fields, transition requests
 - **Control zone transits**: cross a CTR with a clearance, routed via Visual Reference Points in the UK
 - **Special VFR**: ask for a Special VFR departure, arrival or transit when the weather is below VFR minima
-- **Uncontrolled fields**: CTAF/UNICOM self-announcement frequencies with the ability to make blind calls (currently player only; AI VFR traffic is currently contained to circuit aircraft, VFR traffic is being expanded in each update)
+- **Uncontrolled fields**: CTAF/UNICOM self-announcement frequencies with the ability to make blind calls (AI VFR traffic is currently contained to circuit aircraft, VFR traffic is being expanded in each update)
 - **Aerodrome services**: AFIS/FISO ("Information"), Air/Ground radio, and US Flight Service Stations
 - **COM2**: monitor any frequency on your second radio
 - **Broadcast stations**: [AWOS, ASOS, and AWIS](../knowledge-base/atis.md#asos-awos-awis-and-awib) weather frequencies

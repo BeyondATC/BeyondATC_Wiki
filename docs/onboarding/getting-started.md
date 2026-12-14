@@ -87,8 +87,8 @@ Settings in details:
 
     | Setting                | Detail                                                                            |
     | ---------------------- | --------------------------------------------------------------------------------- |
-    | Controller Voice Model | Voices that will be used for controllers. You can select basic (free) or premium voices (will use Premium Characters) |
-    | Traffic Voice Model    | Voices that will be used for traffic. You can select basic (free) or premium voices (will use Premium Characters) |
+    | Controller Voice Model | Voices that will be used for controllers. You can select local (free) or premium voices (will use Premium Characters) |
+    | Traffic Voice Model    | Voices that will be used for traffic. You can select local (free) or premium voices (will use Premium Characters) |
 
 ### Setting up AI Traffic
 

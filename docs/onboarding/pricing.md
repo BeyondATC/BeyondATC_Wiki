@@ -9,7 +9,7 @@ It includes:
 - **Full Access** to BeyondATC and all of its core features and all future updates.
 - 50,000 FREE Premium Characters. (About an hour of speech)
 - Unlimited Push to Talk
-- Basic Voice Model - 100+ good quality voices with many accents. This voice model has NO EXTRA COST!
+- Local Voice Model - good quality voices with many accents. This voice model comes with your purchase
 - Premium Voice Model - 250+ very high quality voices with accents from every country. **This model is not needed to use BeyondATC**. It is ONLY to use the high quality premium voices (require Premium Characters at an additional cost)
 
 ## BeyondATC Supporter Pack - $59.99
