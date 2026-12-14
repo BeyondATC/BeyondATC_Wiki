@@ -2338,11 +2338,11 @@
 <p>You can declare various emergencies in BeyondATC which allow you to divert and get priority handling from ATC. This page explains what emergencies are handled, how the interaction will work and how BATC will react to your emergency.</p>
 <div class="admonition info">
 <p class="admonition-title">When is the Emergency menu available?</p>
-<p>The <strong>Emergency</strong> menu is available once you are airborne and talking to Tower or a radar controller (Departure, Approach or Center). Ground emergencies are not supported.</p>
+<p>The <strong>Emergency</strong> menu is available once you are airborne and talking to Tower or a radar controller (Departure, Approach or Center). If flying VFR flights you can also declare emergencies with FIS, AFIS, Air/Ground and Flight Service units. Ground emergencies are not supported.</p>
 </div>
 <hr />
 <h2 id="declaring-an-emergency">Declaring an emergency</h2>
-<p>Open <strong>Emergency</strong>, choose <strong>Mayday</strong> or <strong>Pan Pan</strong>, then pick what the nature of your emergency.</p>
+<p>Open <strong>Emergency</strong>, choose <strong>Mayday</strong> or <strong>Pan Pan</strong>, then pick the nature of your emergency.</p>
 <table>
 <thead>
 <tr>
@@ -2368,7 +2368,7 @@
 <p>You can of course declare by voice, for example <em>"Mayday, mayday, mayday, Swiss 3PH, engine failure"</em>. If you declare Mayday or Pan Pan without a reason, ATC will ask you for the nature of your emergency.</p>
 <div class="admonition tip">
 <p class="admonition-title">Changing your mind</p>
-<p>Once you have declared an incident, you will be update to <strong>Upgrade to Mayday</strong>, <strong>Downgrade to Pan Pan</strong> or, if resolved, <strong>Cancel Emergency</strong>.</p>
+<p>Once you have declared an incident, you will be able to <strong>Upgrade to Mayday</strong>, <strong>Downgrade to Pan Pan</strong> or, if resolved, <strong>Cancel Emergency</strong>.</p>
 </div>
 <hr />
 <h2 id="what-atc-will-ask-you">What ATC will ask you</h2>
@@ -2420,9 +2420,9 @@
 <td>See <a href="#your-intentions">Your intentions</a></td>
 </tr>
 <tr>
-<td><em>"When able, say fuel remaining and souls on board"</em></td>
+<td><em>"When able, say souls on board"</em></td>
 <td>Once your intentions are known</td>
-<td><strong>Report Fuel and Souls</strong>.</td>
+<td><strong>Report Souls on Board</strong>.</td>
 </tr>
 </tbody>
 </table>
@@ -2461,10 +2461,6 @@
 </table>
 <p>You can also answer by voice with the airport's name or ICAO code, <em>"return to the field"</em> or <em>"the nearest airport"</em>.</p>
 <p>If you need to change your plan later, use <strong>Emergency &gt; Change Intentions</strong>.</p>
-<div class="admonition info">
-<p class="admonition-title">Diversions are for IFR flights only</p>
-<p>Flying back and diverting need an airborne IFR flight. Diverts are also only for the 3 nearest suitable, BATC currently does not support diverts to any airport. </p>
-</div>
 <hr />
 <h2 id="immediate-returns">Immediate returns</h2>
 <p>If something goes wrong just after takeoff, you can return to your departure airport straight away. Declare a Mayday or Pan Pan, and when ATC asks for your intentions use <strong>Fly Back to (departure)</strong> or say <em>"request return to the field"</em>.</p>
@@ -2491,8 +2487,8 @@
 <li>Arriving traffic will be put into holds or sent around.</li>
 <li>You will not be given any speed control.</li>
 </ul>
-<p>When you reach Approach and under Mayday, you'll be asked which runway they want: <em>"Swiss 3PH, you are number one, can you accept runway 26L?"</em>. You can accept, or ask for any other runway at the airport.</p>
-<p>With a Pan Pan you will need to ask if you need priority approach with <strong>Emergency &gt; Priority Approach</strong>.</p>
+<p>When you reach Approach and under Mayday, you'll be asked which runway you want: <em>"Swiss 3PH, you are number one, can you accept runway 26L?"</em>. You can accept, or ask for any other runway at the airport.</p>
+<p>With a Pan Pan you will need to ask if you need priority approach with <strong>Emergency &gt; Priority Approach</strong>. VFR flights with Tower should use <strong>Emergency &gt; Priority Landing Runway (runway)</strong> instead, for both Mayday and Pan Pan.</p>
 <p>After that, <strong>Emergency &gt; Change Runway</strong> lets you pick another runway while you are with Approach.</p>
 <div class="admonition info">
 <p class="admonition-title">Note</p>
@@ -2504,7 +2500,7 @@
 <p>If your fuel state gets worse, declare a Pan Pan or Mayday with <strong>Low fuel</strong>.</p>
 <hr />
 <h2 id="squawk-7700">Squawk 7700</h2>
-<p>If you set 7700 without making any radio call, ATC will ask you to confirm you are declaring an emergency. Where you can answer <strong>Affirm, Mayday</strong>, <strong>Affirm, Pan Pan</strong> or <strong>Negative</strong>.</p>
+<p>If you set 7700 without making any radio call, ATC will ask you to confirm you are declaring an emergency. You can answer <strong>Affirm, Mayday</strong>, <strong>Affirm, Pan Pan</strong> or <strong>Negative</strong>.</p>
 <p>If you do not answer, ATC will treat it as a legitimate Mayday call.</p>
 <hr />
 <h2 id="radio-failure">Radio failure</h2>
@@ -2522,7 +2518,7 @@
 <ol>
 <li>Tower will acknowledge and ask you to advise when you are clear of the runway. The runway stays blocked for other traffic until you do.</li>
 <li>Once you have vacated, use <strong>Report Clear of Runway</strong>.</li>
-<li>On Ground you can then choose <strong>Request Taxi Back to Runway</strong> for another attempt, or <strong>Request Taxi to Parking</strong> to return to the gate.</li>
+<li>On Ground you can then choose <strong>Request Taxi Back to Runway</strong> for another attempt, or <strong>Request Taxi to Parking</strong> to return to the gate. VFR flights get the usual VFR ground options instead.</li>
 </ol>
 <div class="admonition info">
 <p class="admonition-title">Note</p>
