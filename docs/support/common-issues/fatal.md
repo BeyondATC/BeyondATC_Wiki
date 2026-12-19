@@ -27,6 +27,6 @@ If the above steps do not resolve your issue, please share your `player.log` fil
   ```
   %userprofile%\appdata\locallow\Skirmish Mode Games, Inc\BeyondATC
   ```
-- **Support Channel:** [Discord Support](https://discord.com/channels/1082413096045391915/1316525717881880597)
+- **Support Channel:** [#batc-support](https://discord.com/channels/1082413096045391915/1234729569270104144)
 
 We appreciate your patience while we work to resolve the issue!

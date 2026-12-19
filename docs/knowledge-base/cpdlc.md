@@ -102,6 +102,7 @@ Supported with an additional addon:
 - Asobo Daher TBM9 ([Garmin 3000/5000 CPDLC and Simbrief](https://flightsim.to/file/98506/garmin-3000-5000-cpdlc-and-simbrief))
 - Liv2Air Cj3+ ([Garmin 3000/5000 CPDLC and Simbrief](https://flightsim.to/file/98506/garmin-3000-5000-cpdlc-and-simbrief))
 - Asobo Cirrus Vision Jet MSFS 2024 ([Garmin 3000/5000 CPDLC and Simbrief](https://flightsim.to/file/98506/garmin-3000-5000-cpdlc-and-simbrief))
+- X-Plane 12 for non natively compatible aircraft ([X-Datalink](https://forums.x-plane.org/files/file/103179-x-datalink/))
 
 *Please note that this list might not be exhaustive. Check your aircraft addon if BeyondATC is listed as a CPDLC/ACARS provider. Let us know if any addon is missing!*
 
